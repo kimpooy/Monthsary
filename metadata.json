@@ -1,0 +1,6 @@
+{
+  "name": "Always & Still — Monthsary Keepsake",
+  "description": "An interactive relationship monthsary website featuring a live time-together countdown, wax-sealed open letter, and curated photo gallery built with Vue and JavaScript.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
